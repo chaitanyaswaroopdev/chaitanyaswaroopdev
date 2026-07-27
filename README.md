@@ -15,7 +15,7 @@
 
 > **Results-driven DevOps & Cloud Engineer** with **6+ years of experience** architecting and automating CI/CD pipelines, cloud infrastructure, and deployments at enterprise scale.
 
-- 🏢 Currently working as **Technology Lead @ Infosys** (supporting Bank of America)
+- 🏢 Currently working as **Technology Lead @ Infosys** (supporting ATT)
 - 🌩️ Specializing in **AWS, Kubernetes, Docker, Terraform & Ansible**
 - 🔄 Passionate about **Automation, Continuous Integration & Delivery**
 - 🎓 **M.S. Applied Computer Science** — Northwest Missouri State University
