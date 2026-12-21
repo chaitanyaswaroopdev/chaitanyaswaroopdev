@@ -1,90 +1,131 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FF6B35&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Swaroop+U;DevOps+%26+Cloud+Engineer+(AWS+%7C+Azure);Azure+AI+%7C+Kubernetes+%7C+Terraform+%7C+CI%2FCD;6%2B+Years+of+Engineering+Excellence" alt="Typing SVG" />
-</h1>
-
+<!-- Animated Wave Header -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chaitanyaswaroopdev&label=Profile%20Views&color=FF6B35&style=flat-square" alt="Profile Views" />
-  <a href="https://www.linkedin.com/in/swaroop-u"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:chaitanya.udata129@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square" alt="Open to Work" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:0078D4&height=200&section=header&text=Swaroop%20U&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20%26%20Cloud%20Engineer%20%7C%20AWS%20%E2%80%A2%20Azure%20%E2%80%A2%20AI%20Infrastructure&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
 </p>
 
----
+<!-- Animated Typing Subtitle -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00A4EF&center=true&vCenter=true&width=750&lines=Building+Resilient+Cloud+%26+AI+Infrastructure;Automating+CI%2FCD+%7C+Terraform+%7C+Kubernetes+%7C+Ansible;Azure+OpenAI+(GPT-4o)+%26+Enterprise+DevOps;6%2B+Years+of+Engineering+Excellence" alt="Typing SVG" />
+</p>
 
-## 🚀 About Me
+<!-- Status & Social Badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chaitanyaswaroopdev&label=PROFILE+VIEWS&color=0078D4&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/swaroop-u">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:chaitanya.udata129@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open_to_Work-00C853?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Open to Work" />
+</p>
 
-> **Results-driven DevOps & Cloud Engineer** with **6+ years of experience** designing, automating, and optimizing **AWS & Azure cloud infrastructure**, **AI/LLM platforms**, and **enterprise CI/CD pipelines**.
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-- 🏢 Currently working as **Azure DevOps Engineer @ Infosys** *(supporting AT&T)*
-- 🤖 Managing **Microsoft Azure AI Infrastructure**, **OpenAI GPT-4o** integrations, cognitive search, and **Python/Node.js** microservices
-- 🌩️ Deep expertise in **AWS, Microsoft Azure, Kubernetes, Docker, Terraform & Ansible**
-- 🔄 Passionate about **SAFe Agile, Automation, Continuous Integration/Delivery & Infrastructure as Code**
-- 🎓 **M.S. Applied Computer Science** — Northwest Missouri State University
-- 📍 Based in **Plano, Texas, USA**
-- 💼 Open to **Full-Time / W2 Opportunities** (On-site, Hybrid, or Remote)
-- 📩 Reach me at **chaitanya.udata129@gmail.com**
+## 👨‍💻 `whoami` — About Me
 
----
+```yaml
+name: Swaroop U
+role: Azure DevOps Engineer @ Infosys (AT&T)
+location: Plano, Texas, USA
+experience: 6+ Years
+education: M.S. Applied Computer Science, Northwest Missouri State University
+focus:
+  - Cloud Architecture (Microsoft Azure & AWS)
+  - Azure AI Infrastructure & OpenAI GPT-4o Integration
+  - Enterprise CI/CD, IaC & Container Orchestration
+availability: Open to Full-Time / W2 Roles (On-site, Hybrid, Remote)
+contact: chaitanya.udata129@gmail.com
+```
 
-## 🛠️ Tech Stack & Tools
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-### ☁️ Cloud & AI Platforms
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=for-the-badge&logo=openai&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
+## 🛠️ Tech Stack & Ecosystem
 
-### ⚙️ CI/CD & Automation
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible_Tower-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![XLR](https://img.shields.io/badge/XL_Release-003A70?style=for-the-badge&logo=xebialabs&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+<p align="center">
+  <!-- Interactive Skill Icons Grid -->
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=azure,aws,kubernetes,docker,terraform,ansible,jenkins,git,bitbucket,python,nodejs,maven&perline=6&theme=dark" alt="Tech Stack Icons" />
+  </a>
+</p>
 
-### 🐳 Containerization & Orchestration
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+<div align="center">
 
-### 🏗️ Infrastructure as Code
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=for-the-badge&logo=amazon-aws&logoColor=white)
+| Domain | Technologies |
+| :--- | :--- |
+| **☁️ Cloud & AI** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=flat-square&logo=openai&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900) |
+| **⚙️ CI/CD & Automation** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible_Tower-EE0000?style=flat-square&logo=ansible&logoColor=white) ![XLR](https://img.shields.io/badge/XLR_Release-003A70?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) |
+| **🐳 Containers & IaC** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazon-aws&logoColor=white) |
+| **💻 App & VCS** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![MS Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoft-teams&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) |
+| **🖥️ AWS Services** | ![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white) ![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazon-aws&logoColor=white) ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white) ![Route53](https://img.shields.io/badge/Route53-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white) |
+| **🖥️ Azure Services** | ![VMs](https://img.shields.io/badge/VMs-F2A93B?style=flat-square&logo=microsoft-azure&logoColor=white) ![Blob Storage](https://img.shields.io/badge/Blob_Storage-569A31?style=flat-square&logo=microsoft-azure&logoColor=white) ![Entra ID](https://img.shields.io/badge/Entra_ID-D3424B?style=flat-square&logo=microsoft-azure&logoColor=white) ![Azure AI](https://img.shields.io/badge/Azure_AI-8C4FFF?style=flat-square&logo=microsoft-azure&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-8C4FFF?style=flat-square&logo=azure-devops&logoColor=white) ![AKS](https://img.shields.io/badge/AKS-326CE5?style=flat-square&logo=kubernetes&logoColor=white) |
 
-### 💻 Languages & App Ecosystem
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge&logo=microsoft-teams&logoColor=white)
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+</div>
 
-### 🗃️ Version Control
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-### 🖥️ AWS Services
-![EC2](https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
-![IAM](https://img.shields.io/badge/IAM-DD344C?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Route53](https://img.shields.io/badge/Route53-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
+## 📈 Impact & Career Highlights
 
----
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <h3>⚡ 50% Less Downtime</h3>
+      <p>Proactive monitoring & incident response strategies</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>🚀 40% Faster Response</h3>
+      <p>Targeted server & infrastructure performance tuning</p>
+    </td>
+    <td align="center" width="33%">
+      <h3>🔄 25% Faster Delivery</h3>
+      <p>Agile & SAFe execution across enterprise teams</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <h3>🤖 Azure AI Platform</h3>
+      <p>GPT-4o integration, cognitive search & Teams microservices (AT&T)</p>
+    </td>
+    <td align="center">
+      <h3>🛡️ 30% Fewer Defects</h3>
+      <p>Streamlined testing pipelines & quality gates</p>
+    </td>
+    <td align="center">
+      <h3>🏦 Enterprise CD Owner</h3>
+      <p>End-to-end onboarding via Ansible Tower, XLR & Celestial (BofA)</p>
+    </td>
+  </tr>
+</table>
 
-## 📈 Career Highlights
+## 💼 Experience Timeline
 
-| 🏆 Achievement | 📊 Impact |
-|---|---|
-| **Azure AI & LLM Platform (AT&T)** | Deployed & scaled Azure AI infrastructure, GPT-4o integration, and Teams/Web App microservices |
-| **System Downtime** | **50% reduction** via proactive monitoring & incident response |
-| **Server Performance** | **40% faster** response time through targeted optimization |
-| **Defect Leakage** | **30% reduction** by streamlining testing processes |
-| **Delivery Speed** | **25% increase** via Agile & SAFe methodologies |
-| **Enterprise CD (Bank of America)** | Owned end-to-end CD onboarding using Ansible Tower, XLR & Celestial |
+> **Infosys (AT&T)** — *Azure DevOps Engineer* `Jun 2026 – Present`
+> **Infosys (Bank of America)** — *Technology Lead* `May 2024 – Jun 2026`
+> **Informatica** — *DevOps Engineer* `Oct 2023 – Apr 2024`
+> **Cognizant** — *DevOps Engineer - Technical Lead* `Nov 2020 – Aug 2021`
+> **Perfexion Information Technologies** — *DevOps Engineer* `Jun 2017 – Oct 2020`
 
----
+## 🎓 Education & Certifications
 
-## 💼 Work Experience
+* 🎓 **Master's in Applied Computer Science** — Northwest Missouri State University *(Aug 2021 – Dec 2022)*
+* 🎓 **B.Tech in Electrical, Electronics & Communications Engineering** — Jawaharlal Nehru Technological University *(Sep 2013 – May 2017)*
+* 📜 **Certifications:** PbD — Privacy by Design Intermediate *(DPO Official)* • Essentials of Cloud Computing • ISG Training *(Phishing, Data Leakage, Policies)* • ISAFE • Workplace Safety
 
-```text
-🏢 Infosys (AT&T)                → Azure DevOps Engineer       | Jun 2026 – Present
-🏢 Infosys (Bank of America)     → Technology Lead             | May 2024 – Jun 2026
-🏢 Informatica                   → DevOps Engineer             | Oct 2023 – Apr 2024
-🏢 Cognizant                     → DevOps Engineer - Tech Lead | Nov 2020 – Aug 2021
-🏢 Perfexion Information Tech    → DevOps Engineer             | Jun 2017 – Oct 2020
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
+## 🤝 Let's Connect!
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/swaroop-u">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Swaroop-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:chaitanya.udata129@gmail.com">
+    <img src="https://img.shields.io/badge/Email-chaitanya.udata129%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<!-- Animated Wave Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer Wave" />
+</p>
