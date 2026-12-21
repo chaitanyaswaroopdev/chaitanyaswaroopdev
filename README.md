@@ -83,8 +83,8 @@
 ## 💼 Work Experience
 
 ```text
-🏢 Infosys (AT&T)                → Azure DevOps Engineer     | Jun 2026 – Present
-🏢 Infosys (Bank of America)     → Technology Lead           | May 2024 – Jun 2026
-🏢 Informatica                   → DevOps Engineer           | Oct 2023 – Apr 2024
+🏢 Infosys (AT&T)                → Azure DevOps Engineer       | Jun 2026 – Present
+🏢 Infosys (Bank of America)     → Technology Lead             | May 2024 – Jun 2026
+🏢 Informatica                   → DevOps Engineer             | Oct 2023 – Apr 2024
 🏢 Cognizant                     → DevOps Engineer - Tech Lead | Nov 2020 – Aug 2021
-🏢 Perfexion Information Tech    → DevOps Engineer           | Jun 2017 – Oct 2020
+🏢 Perfexion Information Tech    → DevOps Engineer             | Jun 2017 – Oct 2020
