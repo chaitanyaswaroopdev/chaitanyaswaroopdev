@@ -1,4 +1,3 @@
-<!-- Animated Wave Header -->
 <!-- Header Banner -->
 <p align="center">
   <img src="./banner_image.jpeg" width="100%" alt="Swaroop U - DevOps & Cloud Banner" />
@@ -23,28 +22,35 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 👨‍💻 `whoami` — About Me
+<!-- Animated Heading: About Me -->
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="28" height="28" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=350&height=35&lines=About+Me" alt="About Me" />
+</h2>
 
 ```yaml
-name: Chaitanya Swaroop
-role: Azure DevOps Engineer @ Infosys (AT&T)
-location: Plano, Texas, USA
-experience: 6+ Years
-education: M.S. Applied Computer Science, Northwest Missouri State University
-focus:
+Name: Chaitanya Swaroop
+Role: Azure DevOps Engineer @ Infosys (AT&T)
+Location: Plano, Texas, USA
+Experience: 6+ Years
+Education: M.S. Applied Computer Science, Northwest Missouri State University
+Focus:
   - Cloud Architecture (Microsoft Azure & AWS)
   - Azure AI Infrastructure & OpenAI GPT-4o Integration
   - Enterprise CI/CD, IaC & Container Orchestration
-availability: Open to Full-Time / W2 Roles (On-site, Hybrid, Remote)
-contact: chaitanya.udata129@gmail.com
+Availability: Open to Full-Time / W2 Roles (On-site, Hybrid, Remote)
+Contact: chaitanya.udata129@gmail.com
 ```
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 🛠️ Tech Stack & Ecosystem
+<!-- Animated Heading: Tech Stack & Ecosystem -->
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6e0_fe0f/512.gif" width="28" height="28" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=480&height=35&lines=Tech+Stack+%26+Ecosystem" alt="Tech Stack & Ecosystem" />
+</h2>
 
 <p align="center">
-  <!-- Interactive Skill Icons Grid -->
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=azure,aws,kubernetes,docker,terraform,ansible,jenkins,git,bitbucket,python,nodejs,maven&perline=6&theme=dark" alt="Tech Stack Icons" />
   </a>
@@ -55,7 +61,7 @@ contact: chaitanya.udata129@gmail.com
 | Domain | Technologies |
 | :--- | :--- |
 | **☁️ Cloud & AI** | ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white) ![Azure AI](https://img.shields.io/badge/Azure_AI-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_GPT--4o-412991?style=flat-square&logo=openai&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900) |
-| **⚙️ CI/CD & Automation** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible_Tower-EE0000?style=flat-square&logo=ansible&logoColor=white) ![XLR](https://img.shields.io/badge/XLR_Release-003A70?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) |
+| **⚙️ CI/CD & Automation** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible_Tower-EE0000?style=flat-square&logo=ansible&logoColor=white) ![XLR](https://img.shields.io/badge/XL_Release-003A70?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white) |
 | **🐳 Containers & IaC** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![CloudFormation](https://img.shields.io/badge/CloudFormation-FF4F8B?style=flat-square&logo=amazon-aws&logoColor=white) |
 | **💻 App & VCS** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) ![MS Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=flat-square&logo=microsoft-teams&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) |
 | **🖥️ AWS Services** | ![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazon-aws&logoColor=white) ![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazon-s3&logoColor=white) ![IAM](https://img.shields.io/badge/IAM-DD344C?style=flat-square&logo=amazon-aws&logoColor=white) ![CloudFront](https://img.shields.io/badge/CloudFront-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white) ![Route53](https://img.shields.io/badge/Route53-8C4FFF?style=flat-square&logo=amazon-aws&logoColor=white) |
@@ -65,7 +71,11 @@ contact: chaitanya.udata129@gmail.com
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 📈 Impact & Career Highlights
+<!-- Animated Heading: Impact & Career Highlights -->
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" width="28" height="28" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=550&height=35&lines=Impact+%26+Career+Highlights" alt="Impact & Career Highlights" />
+</h2>
 
 <table align="center">
   <tr>
@@ -98,15 +108,25 @@ contact: chaitanya.udata129@gmail.com
   </tr>
 </table>
 
-## 💼 Experience Timeline
+<!-- Animated Heading: Experience Timeline -->
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f4c8/512.gif" width="28" height="28" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=480&height=35&lines=Experience+Timeline" alt="Experience Timeline" />
+</h2>
 
-> **Infosys (AT&T)** — *Azure DevOps Engineer* `Jun 2026 – Present`
-> **Infosys (Bank of America)** — *Technology Lead* `May 2024 – Jun 2026`
-> **Informatica** — *DevOps Engineer* `Oct 2023 – Apr 2024`
-> **Cognizant** — *DevOps Engineer - Technical Lead* `Nov 2020 – Aug 2021`
-> **Perfexion Information Technologies** — *DevOps Engineer* `Jun 2017 – Oct 2020`
+| Company | Role | Duration |
+| :--- | :--- | :--- |
+| **Infosys (AT&T)** | Azure DevOps Engineer | `Jun 2026 – Present` |
+| **Infosys (Bank of America)** | Technology Lead | `May 2024 – Jun 2026` |
+| **Informatica** | DevOps Engineer | `Oct 2023 – Apr 2024` |
+| **Cognizant** | DevOps Engineer - Technical Lead | `Nov 2020 – Aug 2021` |
+| **Perfexion Information Technologies** | DevOps Engineer | `Jun 2017 – Oct 2020` |
 
-## 🎓 Education & Certifications
+<!-- Animated Heading: Education & Certifications -->
+<h2>
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f393/512.gif" width="28" height="28" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=550&height=35&lines=Education+%26+Certifications" alt="Education & Certifications" />
+</h2>
 
 * 🎓 **Master's in Applied Computer Science** — Northwest Missouri State University *(Aug 2021 – Dec 2022)*
 * 🎓 **B.Tech in Electrical, Electronics & Communications Engineering** — Jawaharlal Nehru Technological University *(Sep 2013 – May 2017)*
@@ -114,7 +134,11 @@ contact: chaitanya.udata129@gmail.com
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 
-## 🤝 Let's Connect!
+<!-- Animated Heading: Let's Connect! -->
+<h2 align="center">
+  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" width="32" height="32" align="absmiddle" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=1000&color=00A4EF&vCenter=true&width=215&height=35&lines=Let's+Connect!" alt="Let's Connect!" align="absmiddle" />
+</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/swaroop-u">
@@ -124,9 +148,4 @@ contact: chaitanya.udata129@gmail.com
   <a href="mailto:chaitanya.udata129@gmail.com">
     <img src="https://img.shields.io/badge/Email-chaitanya.udata129%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-</p>
-
-<!-- Animated Wave Footer -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="Footer Wave" />
 </p>
