@@ -1,6 +1,7 @@
 <!-- Animated Wave Header -->
+<!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:0078D4&height=200&section=header&text=Swaroop%20U&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20%26%20Cloud%20Engineer%20%7C%20AWS%20%E2%80%A2%20Azure%20%E2%80%A2%20AI%20Infrastructure&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
+  <img src="./banner_image.jpeg" width="100%" alt="Swaroop U - DevOps & Cloud Banner" />
 </p>
 
 <!-- Animated Typing Subtitle -->
