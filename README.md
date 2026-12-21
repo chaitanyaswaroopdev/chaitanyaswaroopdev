@@ -26,7 +26,7 @@
 ## 👨‍💻 `whoami` — About Me
 
 ```yaml
-name: Swaroop U
+name: Chaitanya Swaroop
 role: Azure DevOps Engineer @ Infosys (AT&T)
 location: Plano, Texas, USA
 experience: 6+ Years
